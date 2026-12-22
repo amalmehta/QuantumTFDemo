@@ -13,3 +13,8 @@ paper/arxiv/*.out
 paper/arxiv/*.bbl
 paper/arxiv/*.blg
 paper/arxiv/*.xdv
+
+# Build notes, kept local
+/CLAUDE.md
+/Shortcuts.md
+/demo_with_quantumtf.md

@@ -3,7 +3,6 @@
 ```
 demo_with_quantumtf/
 ├── README.md                     # what it is, visuals, links
-├── demo_with_quantumtf.md        # the project brief, decisions, changelog
 ├── Dockerfile                    # TFQ 0.7.6 / TF 2.18 runtime (recommended)
 ├── requirements-docker.txt       # pins for the Docker image
 ├── requirements.txt              # pins for native macOS (TFQ 0.7.2 / TF 2.7, Python 3.9)
